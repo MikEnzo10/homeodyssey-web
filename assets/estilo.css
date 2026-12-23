@@ -522,3 +522,13 @@ p { margin: 0; }
   .heroes { gap: 10px; }
   .heroe span { font-size: 15px; }
 }
+
+/* 2.0: láminas con su propio marco de móvil (sin el marco extra de .movil) */
+.movil.lamina { padding: 0; background: none; border-radius: 30px; box-shadow: 0 30px 70px rgba(3, 6, 25, .42); overflow: hidden; }
+.movil.lamina img { border-radius: 30px; aspect-ratio: 760 / 1222; object-fit: cover; object-position: center; background: #1B2A78; }
+.paso h2 { font-size: 32px; font-weight: 900; }
+.paso .etiqueta { display: inline-block; margin-bottom: 10px; }
+.paso ul li { list-style: none; }
+.seccion.mundos { padding-top: 0; }
+.papel-como .papel-como-texto { text-align: center; max-width: 34em; margin: 0 auto; color: var(--suave); }
+.papel-como .movil.lamina { width: 260px; margin: 0 auto 18px; }
